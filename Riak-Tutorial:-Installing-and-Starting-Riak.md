@@ -24,12 +24,17 @@ easy_install riak
 ```
 
 #### Starting the Riak Server
-Starting Riak as a service
+As a service
 ```
 riak start
 ```
-Starting Riak in console
+In the console
 ```
 riak console
 ```
+
+#### Verifying the Installation
+1. Start Riak using the 'riak start' command
+2. Type in the console: 'riak ping'
+3. If the console returns 'pong', the installation is complete
 
